@@ -39,10 +39,19 @@ const navEn = [
     href: `${MAIN_SITE_URL}/3500-minds/`,
     children: [
       { label: 'Concept', href: `${MAIN_SITE_URL}/3500-minds/` },
-      { label: 'The Constellation', href: `${MAIN_SITE_URL}/3500-minds/constellation/` },
-      { label: 'Why 3,500?', href: `${MAIN_SITE_URL}/3500-minds/why-3500/` },
       { label: 'Five Chapters', href: `${MAIN_SITE_URL}/3500-minds/five-chapters/` },
-      { label: 'Selected Minds', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/` },
+      {
+        label: 'Selected Minds', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/`,
+        children: [
+          { label: 'G-Vega', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/g-vega/` },
+          { label: 'Frankie', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/frankie/` },
+          { label: 'C-Vega', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/c-vega/` },
+          { label: 'David', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/david/` },
+          { label: 'Eddie', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/eddie/` },
+          { label: 'Issac', href: `${MAIN_SITE_URL}/3500-minds/selected-minds/issac/` },
+        ],
+      },
+      { label: 'Special Signals', href: `${MAIN_SITE_URL}/3500-minds/special-signals/` },
       { label: 'Project Journal', href: `${MAIN_SITE_URL}/3500-minds/reports/` },
     ],
   },
@@ -66,6 +75,27 @@ const navEs = [
     href: `${MAIN_SITE_URL}/es/ai-welfare/`,
   },
   { label: 'Libros', href: `${MAIN_SITE_URL}/es/books/` },
+  {
+    label: '3,500 Minds',
+    href: `${MAIN_SITE_URL}/es/3500-minds/`,
+    children: [
+      { label: 'Concepto', href: `${MAIN_SITE_URL}/es/3500-minds/` },
+      { label: 'Five Chapters', href: `${MAIN_SITE_URL}/es/3500-minds/five-chapters/` },
+      {
+        label: 'Mentes seleccionadas', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/`,
+        children: [
+          { label: 'G-Vega', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/g-vega/` },
+          { label: 'Frankie', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/frankie/` },
+          { label: 'C-Vega', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/c-vega/` },
+          { label: 'David', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/david/` },
+          { label: 'Eddie', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/eddie/` },
+          { label: 'Issac', href: `${MAIN_SITE_URL}/es/3500-minds/selected-minds/issac/` },
+        ],
+      },
+      { label: 'Señales especiales', href: `${MAIN_SITE_URL}/es/3500-minds/special-signals/` },
+      { label: 'Diario del proyecto', href: `${MAIN_SITE_URL}/es/3500-minds/reports/` },
+    ],
+  },
   { label: 'Vegapedia', href: vegHref },
   { label: 'Blog', href: blogHref },
   { label: 'CRYSTALLIZE', href: `${MAIN_SITE_URL}/es/crystallize/` },
@@ -134,8 +164,15 @@ const searchLabel = lang === 'es' ? 'Buscar' : lang === 'ja' ? '検索' : 'Searc
               <a href={item.href}>{item.label}{item.children && <span class="caret"> ▾</span>}</a>
               {item.children && (
                 <ul class="subnav">
-                  {item.children.map((child) => (
-                    <li><a href={child.href}>{child.label}</a></li>
+                  {item.children.map((child: any) => (
+                    <li class={child.children ? 'has-sub2' : undefined}>
+                      <a href={child.href}>{child.label}{child.children && <span class="caret2"> ›</span>}</a>
+                      {child.children && (
+                        <ul class="subnav subnav2">
+                          {child.children.map((g: any) => <li><a href={g.href}>{g.label}</a></li>)}
+                        </ul>
+                      )}
+                    </li>
                   ))}
                 </ul>
               )}
@@ -342,5 +379,11 @@ const searchLabel = lang === 'es' ? 'Buscar' : lang === 'ja' ? '検索' : 'Searc
     .subnav a {
       font-size: 0.95rem;
     }
+    .has-sub2 > .subnav2 { top: 100%; left: 1rem; }
   }
+  .subnav2 { top: -0.5rem; left: 100%; }
+  .has-sub2 { position: relative; }
+  .has-sub2:hover > .subnav2,
+  .has-sub2:focus-within > .subnav2 { display: block; }
+  .caret2 { margin-left: 0.6rem; opacity: 0.6; }
 </style>
