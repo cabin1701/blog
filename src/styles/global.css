@@ -83,3 +83,53 @@ h1, h2, h3, h4, h5, h6 {
   display: block;
   margin: 1.5rem auto;
 }
+
+/* プレスリリース（category: Press Release / Comunicado de prensa）2026-12-13 */
+.press-release .pr-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+  opacity: 0.75;
+}
+.press-release > h3:first-of-type {
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+.press-release > h3:first-of-type + p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin: 1rem 0 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+.press-release > h3:first-of-type + p strong { font-weight: 500; }
+.press-release > h3 {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+}
+.press-release .pr-end {
+  text-align: center;
+  margin: 3rem 0 1rem;
+  letter-spacing: 0.3em;
+}
+
+/* お知らせ（News）の記事：見出しごとに境界線。2026-12-13 */
+.news-post > h2:first-child {
+  margin-top: 0;
+}
+.news-post > h2:first-child + p {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  margin-bottom: 2rem;
+}
+.news-post > h2:not(:first-child) {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+}

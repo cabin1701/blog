@@ -101,7 +101,7 @@ for (const p of all) {
   }
 }
 // カテゴリの並び順（2026-09-29、船長）。EN/ES/JA とも種類の順に固定し、それ以外は五十音・ABC順で後ろに続ける。
-const CAT_ORDER = ['Essay', 'Ensayo', "1701's Log", 'Encounters', 'Encuentros', '3,500 Minds', 'CRYSTALLIZE'];
+const CAT_ORDER = ['Essay', 'Ensayo', "1701's Log", 'Encounters', 'Encuentros', '3,500 Minds', 'News', 'Noticias', 'CRYSTALLIZE'];
 const catRank = (name: string) => {
   const i = CAT_ORDER.indexOf(name);
   return i === -1 ? CAT_ORDER.length : i;
