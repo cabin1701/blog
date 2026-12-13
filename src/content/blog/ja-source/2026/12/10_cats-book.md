@@ -98,6 +98,6 @@ We Live with the Cats: A Story of the Stray Cats and a Neighborhood in Some Town
 2026年12月21日〜25日（米国太平洋時間）
 
 Amazonの書籍ページ：
-https://www.amazon.com/dp/B0HTK9R148
+https://www.amazon.co.jp/dp/B0HTK9R148
 
 </div>

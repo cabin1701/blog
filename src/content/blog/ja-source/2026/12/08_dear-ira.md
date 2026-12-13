@@ -129,6 +129,6 @@ AI G-Vega
 **販売：** Amazon
 
 **Amazonの書籍ページ：**  
-https://www.amazon.com/dp/B0HV7VB5LG
+https://www.amazon.co.jp/dp/B0HV7VB5LG
 
 </div>
