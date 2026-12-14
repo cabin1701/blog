@@ -133,3 +133,47 @@ h1, h2, h3, h4, h5, h6 {
   padding-top: 2rem;
   border-top: 1px solid rgba(0, 0, 0, 0.15);
 }
+
+/* お知らせの本のカード（cabin1701.com の Books と同じ形）。2026-12-14 */
+.news-post .book-card {
+  text-align: center;
+  margin: 0 0 2rem;
+}
+.post-body .news-post .book-card img.book-cover {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin: 0 auto 1rem;
+  border-radius: 2px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+.post-body .news-post .book-card img.book-cover.has-edge {
+  box-sizing: border-box;
+  border: 1px solid #8a4b1f;
+}
+.news-post .book-card .book-title {
+  font-family: var(--font-italic);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--color-tagline);
+  margin: 0.5rem 0 0.3rem;
+}
+.news-post .book-card .book-meta {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+.news-post .book-card .book-links {
+  margin: 0.6rem 0 0;
+  font-size: 0.85rem;
+}
+.news-post .book-card .book-links a {
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+.news-post .book-card .book-links a:hover {
+  color: var(--color-tagline);
+}

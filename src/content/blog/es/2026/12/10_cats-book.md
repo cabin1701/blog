@@ -19,6 +19,13 @@ excerpt: "Un registro de los gatos y las personas que viven en una pequeña loca
 **Idioma del libro: Inglés**  
 **Formato: Amazon Kindle**
 
+<div class="book-card">
+<a href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener"><img class="book-cover has-edge" src="https://cabin1701.com/images/books/we-live-with-the-cats.jpg" alt="We Live with the Cats portada" /></a>
+<p class="book-title">We Live with the Cats</p>
+<p class="book-meta">Seina<br />Ilustraciones: Yuka K.</p>
+<p class="book-links"><a href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener">Ver en Amazon</a></p>
+</div>
+
 Se ha publicado *We Live with the Cats: A Story of the Stray Cats and a Neighborhood in Some Town in Japan*.
 
 Este libro de no ficción documenta la vida de los gatos callejeros y de las personas que los rodean en una localidad de Japón, principalmente entre junio de 2024 y febrero de 2025.

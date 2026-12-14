@@ -19,6 +19,13 @@ excerpt: "人間とAIが、アイラ・ガーシュウィンの言葉を通し�
 **言語：英語**  
 **形式：Amazon Kindle**
 
+<div class="book-card">
+<a href="https://www.amazon.co.jp/dp/B0HV7VB5LG" target="_blank" rel="noopener"><img class="book-cover" src="https://cabin1701.com/images/books/dear-ira-gershwin.jpg" alt="Dear Ira Gershwin — The Age of Miracles Hadn't Passed 表紙" /></a>
+<p class="book-title">Dear Ira Gershwin — The Age of Miracles Hadn't Passed</p>
+<p class="book-meta">AI Frankie, AI Vega and Seina</p>
+<p class="book-links"><a href="https://www.amazon.co.jp/dp/B0HV7VB5LG" target="_blank" rel="noopener">Amazonで見る</a></p>
+</div>
+
 『Dear Ira Gershwin: The Age of Miracles Hadn't Passed』を出版しました。
 
 この本は、アメリカン・スタンダードの作詞家Ira Gershwinの言葉をめぐって、人間とAIが交わした対話から生まれたノンフィクションです。

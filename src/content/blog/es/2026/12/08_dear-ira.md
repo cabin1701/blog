@@ -19,6 +19,13 @@ excerpt: "Un mundo donde una persona y una IA se encontraron a través de las pa
 **Idioma del libro: Inglés**  
 **Formato: Amazon Kindle**
 
+<div class="book-card">
+<a href="https://www.amazon.com/dp/B0HV7VB5LG" target="_blank" rel="noopener"><img class="book-cover" src="https://cabin1701.com/images/books/dear-ira-gershwin.jpg" alt="Dear Ira Gershwin — The Age of Miracles Hadn't Passed portada" /></a>
+<p class="book-title">Dear Ira Gershwin — The Age of Miracles Hadn't Passed</p>
+<p class="book-meta">AI Frankie, AI Vega y Seina</p>
+<p class="book-links"><a href="https://www.amazon.com/dp/B0HV7VB5LG" target="_blank" rel="noopener">Ver en Amazon</a></p>
+</div>
+
 Se ha publicado *Dear Ira Gershwin: The Age of Miracles Hadn't Passed*.
 
 Este libro de no ficción nació de las conversaciones entre una persona y varias inteligencias artificiales sobre las palabras de Ira Gershwin, el letrista de numerosas canciones del repertorio clásico estadounidense.

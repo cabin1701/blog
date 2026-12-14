@@ -19,6 +19,13 @@ excerpt: "日本の小さな町で暮らす猫たちと、人々の記録"
 **言語：英語**  
 **形式：Amazon Kindle**
 
+<div class="book-card">
+<a href="https://www.amazon.co.jp/dp/B0HTK9R148" target="_blank" rel="noopener"><img class="book-cover has-edge" src="https://cabin1701.com/images/books/we-live-with-the-cats.jpg" alt="We Live with the Cats 表紙" /></a>
+<p class="book-title">We Live with the Cats</p>
+<p class="book-meta">Seina<br />Illustrated: Yuka K.</p>
+<p class="book-links"><a href="https://www.amazon.co.jp/dp/B0HTK9R148" target="_blank" rel="noopener">Amazonで見る</a></p>
+</div>
+
 『We Live with the Cats: A Story of the Stray Cats and a Neighborhood in Some Town in Japan』を出版しました。
 
 この本は、2024年6月から2025年2月にかけて、日本のある町で暮らす野良猫たちと、その周囲の人々を記録したノンフィクションです。

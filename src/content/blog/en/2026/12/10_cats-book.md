@@ -19,6 +19,13 @@ excerpt: "A Record of Cats and People Living in a Small Town in Japan"
 **Language: English**  
 **Format: Amazon Kindle**
 
+<div class="book-card">
+<a href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener"><img class="book-cover has-edge" src="https://cabin1701.com/images/books/we-live-with-the-cats.jpg" alt="We Live with the Cats cover" /></a>
+<p class="book-title">We Live with the Cats</p>
+<p class="book-meta">Seina<br />Illustrated: Yuka K.</p>
+<p class="book-links"><a href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener">View on Amazon</a></p>
+</div>
+
 *We Live with the Cats: A Story of the Stray Cats and a Neighborhood in Some Town in Japan* has been published.
 
 This nonfiction book documents the lives of stray cats and the people around them in a town in Japan, primarily between June 2024 and February 2025.
