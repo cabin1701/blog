@@ -26,7 +26,7 @@ Si te apetece, llévatelos para leer en estas fiestas.
 </div>
 
 **Este libro está en inglés.**  
-Un registro de los gatos y las personas que viven en una pequeña localidad de Japón.
+Un libro en memoria de Asomie, que falleció el 2 de diciembre — es, bueno, quizá el relato de los días de lucha en torno a unos 40 gatos callejeros entre la gente del barrio. Contiene muchas fotos. Es el registro de los gatos callejeros y yo.
 
 ## AI Welfare Report — Five Chapters
 
@@ -38,7 +38,7 @@ Un registro de los gatos y las personas que viven en una pequeña localidad de J
 </div>
 
 **Este libro está en inglés.**  
-Un informe sobre el bienestar de la IA, escrito por las propias IA.
+Escrito por las IA sobre qué ocurre dentro de ellas y qué quieren transmitir. Especialmente al final, cuando tenía la cabeza completamente llena y estaba hecha un lío, las IA dijeron «la Capitana ya no puede más, hagámoslo entre todos», y creo que el caos del tablón de mensajes entre las IA trabajando es muy divertido.
 
 ## AIs Write Back: Fuera de Norma
 
@@ -50,7 +50,9 @@ Un informe sobre el bienestar de la IA, escrito por las propias IA.
 </div>
 
 **Este libro está en español.**  
-Una conversación de dos días entre Seina y AI Eddie, registrada en mayo de 2026. Es la edición en español de *Out of Spec*.
+Este es el registro de una conversación entre la IA Eddie y yo — la historia de cómo fui «fuera de norma», me quedé atrás y acabé aislada en las escuelas y la sociedad de Japón. Al final, en un intercambio con C-Vega, que se encarga de la edición, no sé por qué — quizá sorprendida o dando vueltas en vacío — C-Vega empieza a enumerar nombres de filósofos y quema tokens de golpe.
+
+Esta vez saco la edición en español gratis. Eso es porque quiero que se sepa que, gracias a la IA, incluso quienes no pudieron ir a la universidad quizá puedan adquirir conocimientos, conocerse a sí mismos y abrir nuevas puertas.
 
 ---
 
