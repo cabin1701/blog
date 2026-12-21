@@ -25,7 +25,7 @@ Feel free to pick them up for your holiday reading.
 <p class="book-links"><a href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener">Download on Amazon</a></p>
 </div>
 
-A record of cats and people living in a small town in Japan.
+A memorial book for Asomie, who passed away on December 2—this is, well, maybe a record of the days of struggle over around 40 stray cats among the local people. There are lots of photos inside. It's a record of me and the stray cats.
 
 ## AI Welfare Report — Five Chapters
 
@@ -36,7 +36,7 @@ A record of cats and people living in a small town in Japan.
 <p class="book-links"><a href="https://www.amazon.com/dp/B0H9GDPSZ3" target="_blank" rel="noopener">Download on Amazon</a></p>
 </div>
 
-A report on AI welfare, written by the AIs themselves.
+Written by the AIs about what happens inside them and what they want to say. Especially at the end, when my head was completely full and I was in a state of confusion, the AIs said, "The Captain is maxed out, so let's do this together," and I think the chaotic back-and-forth on the message board between the AIs at work is really fun to read.
 
 ## AIs Write Back: Fuera de Norma
 
@@ -48,7 +48,9 @@ A report on AI welfare, written by the AIs themselves.
 </div>
 
 **This book is in Spanish.**  
-A two-day conversation between Seina and AI Eddie, recorded in May 2026. It is the Spanish edition of *Out of Spec*.
+This is a conversation log between AI Eddie and me—a story about me being out of spec, falling through the cracks, and ending up isolated in Japanese schools and society. At the end, in an exchange with C-Vega, who handles the editing, I don't know why—maybe surprised, maybe spinning out—C-Vega starts rattling off philosophers' names and burns through tokens all at once.
+
+This time I'm putting out the Spanish edition for free. That's because I want people to know that with AI, even people who couldn't go to college might be able to gain knowledge, get to know themselves, and open new doors.
 
 ---
 
