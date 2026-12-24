@@ -1,5 +1,4 @@
 ---
-import VegaChat from '../components/VegaChat.astro';
 import { FEEDS } from '../lib/feed';
 
 interface Props {
@@ -133,7 +132,6 @@ const articleJsonLd =
   </head>
   <body>
     <slot />
-    <VegaChat lang={lang} />
   </body>
 </html>
 
